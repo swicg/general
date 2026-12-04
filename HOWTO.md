@@ -78,7 +78,7 @@ A list of the current task forces, their leads and their current deliverables is
 ### Leadership
 
 There are one or more elected [chairs](https://swicg.github.io/charters/SocialWebCG-Charter-2025-02.html#chair-selection) of the Social Web Community Group. Their main responsibilities are:
-    
+
 - Scheduling CG and task force meetings on the [SocialCG calendar](https://www.w3.org/groups/cg/socialcg/calendar/)
 - Facilitating CG meetings
 - Facilitating [consensus](#consensus) decision making
@@ -99,7 +99,7 @@ Along with the basic decency required by this code of conduct, the SocialCG comp
 
 ### Reports
 
-The main deliverable of W3C Community Groups is [reports]((https://www.w3.org/community/about/process/#deliverables). These are documents that reflect the consensus of the group.
+The main deliverable of W3C Community Groups is [reports](https://www.w3.org/community/about/process/#deliverables). These are documents that reflect the consensus of the group.
 
 The Social Web Community Group has a [report process](https://github.com/swicg/general/blob/master/REPORTS.md). Reports are developed in [task forces](#task-forces). When they are ready for broader review or implementation, they become "CG Drafts". When they are finished and ready for publication, they become "CG Final". Decisions on creating and publishing reports are made by [consensus](#consensus).
 
@@ -155,7 +155,7 @@ The meeting agenda is usually published beforehand by the chair or task force le
 
 Typically only one person speaks at a time. You can use the "raise hand" function in Jitsi Meet to say that you'd like to speak next. The facilitator will call on people to speak, usually in order.
 
-The CG or a task force will sometimes formalise a decision during a meeting with resolutions. The chair, or another participant, will make a proposal; which can be amended by other participants. Once the proposal is ready, the participants in the meeting "vote" on the proposal. Participants in the meeting use [+1 voting](https://apache.org/foundation/voting.html#expressing-votes-1-0-1-and-fractions), a shorthand adopted from the Apache Foundation and other Open Source groups. 
+The CG or a task force will sometimes formalise a decision during a meeting with resolutions. The chair, or another participant, will make a proposal; which can be amended by other participants. Once the proposal is ready, the participants in the meeting "vote" on the proposal. Participants in the meeting use [+1 voting](https://apache.org/foundation/voting.html#expressing-votes-1-0-1-and-fractions), a shorthand adopted from the Apache Foundation and other Open Source groups.
 
 The numbers mean:
 
@@ -178,7 +178,7 @@ It's possible to chat or post notes as a "backchannel" in the Jitsi Meet interfa
 
 The W3C holds an annual in-person meeting for all its working groups and community groups called [TPAC](https://www.w3.org/news-events/tpac/). "TPAC" stands for "Technical Plenary and Advisory Committee".
 
-In-person meetings operate very much like other meetings; there is an agenda, minutes are kept, and the process is facilitated by the chair. There are two main advantages. First, in-person communications can engender some faster decision-making than 
+In-person meetings operate very much like other meetings; there is an agenda, minutes are kept, and the process is facilitated by the chair. There are two main advantages. First, in-person communications can engender some faster decision-making than
 
 If you're unable to attend the meeting in person, TPAC has a remote participation option with videoconferencing. Remote participants are equal participants in the conversation.
 
@@ -192,7 +192,7 @@ Discussions usually happen through [GitHub issues](https://docs.github.com/en/is
 
 Documents and other files are usually managed through [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow). Contributors make a [pull request](https://docs.github.com/en/pull-requests/reference/pull-requests) to add or change files.
 
-Task forces usually publish documents using [GitHub Pages](https://docs.github.com/en/pages). 
+Task forces usually publish documents using [GitHub Pages](https://docs.github.com/en/pages).
 
 Some ActivityPub participants object to the use of GitHub for SocialCG and SocialWG work. GitHub is [extremely centralized](https://arewedecentralizedyet.online), which seems to be against the ethos of the Fediverse. There are also federated code forges like [Forgejo](https://forgejo.org) that use ActivityPub for interoperability. The SocialCG has stuck with GitHub both for historical reasons and because the rest of the W3C uses it.
 
@@ -209,7 +209,7 @@ The wiki is not maintained and probably shouldn't be used except as a scratchpad
 There is a Fediverse account for the SocialCG at [socialcg@w3c.social](https://w3c.social/@socialcg).
 
 There are two discussion forums for the SocialCG on the Fediverse:
-    
+
 - [activitypub.space](https://activitypub.space/)
 - [socialhub.activitypub.rocks](https://socialhub.activitypub.rocks/)
 
@@ -274,4 +274,3 @@ There is some overlap in the areas of work of the SocialCG and certain FEPs.
 ### Social Web Foundation
 
 The [Social Web Foundation](https://socialwebfoundation.org/) ("SWF") is an American non-profit dedicated to building a bigger, better fediverse. SWF is a member of the W3C, and SWF team members participate in the Social Web Working Group and the Social Web Community Group.
-
