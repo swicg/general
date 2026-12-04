@@ -49,7 +49,7 @@ Most decisions at the W3C are made by [consensus](https://www.w3.org/policies/pr
 - That there are no disagreeing responses or objections that haven't been integrated into the decision
 - That there is general agreement that it's better to move on with the decision than keep discussing
 
-For important decisions, the WG makes ***resolutions*** during in-person [meetings](#meetings).
+For important decisions, the CG makes ***resolutions*** during in-person [meetings](#meetings).
 
 All important decisions of the group are subject to a 14-day [call for consensus](https://swicg.github.io/charters/SocialWebCG-Charter-2025-02.html#calls-for-consensus). The chair or another responsible person posts to the [mailing list](#mailing-list) with [CfC] in the subject line, and participants have 14 days to object. If there are no unresolved objections after 14 days, the decision is treated as complete.
 
