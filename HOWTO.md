@@ -137,6 +137,8 @@ Participating in the SocialCG means contributing to discussions, expressing opin
 
 Software developers and protocol architects are especially welcome. "Regular" users of ActivityPub-enabled software are also welcome, as well as community managers, moderators, researchers, and other interested people. Participants from other protocol ecosystems, like ATProto, are also welcome to participate.
 
+Most SocialCG communications are in English.
+
 ### Mailing list
 
 The [public-swicg](https://lists.w3.org/Archives/Public/public-swicg/) mailing list is an email list for the Social Web Community Group (sometimes called "SWICG"). It is the canonical place where announcements of meetings are made, where calls for [consensus](#consensus) are started, where [chair](#leadership) elections happen, and where important procedural and technical discussions occur.
@@ -228,6 +230,17 @@ Most participants in the SocialCG use their "real name" -- that is, the name the
 Some participants use a pseudonym. Many online communities have a tradition of using pseudonyms, and these participants may be better known for the pseudonym than for their "real name" in those communities.
 
 Participants can use a pseudonym in any of the communications channels of the SocialCG. Some editors and authors even use pseudonyms for attribution in [reports](#reports).
+
+### Asynchronous participation
+
+[Meetings](#meetings) are helpful for collaboration, but not everyone can participate in synchronous meetings. This could be because they have time conflicts like work, or because they live in a place where the time zone difference makes participating in video meetings impractical. Other people are not native speakers of English and either cannot understand the conversation or don't feel comfortable contributing. Still other people have disabilities that make online meetings uncomfortable or impossible.
+
+No matter what the reason, synchronous participation in the SocialCG is **not required**. Anyone should be able to participate on their own time and at their own speed (within some limits). Some important ways to participate asynchronously:
+
+- Follow conversations on the [mailing list](#mailing-list). Messages marked "[CfC]" are calls for [consensus](#consensus) and are the main way the SocialCG makes decisions. You can participate in those decisions at your own pace -- within 14 days.
+- Read, post and comment on [GitHub](#github) issues. The details of most task forces' work is in GitHub issues.
+- Make pull requests on [GitHub](#github).
+- Read meeting minutes on [https://github.com/swicg/meetings](https://github.com/swicg/meetings).
 
 ## Relationship to other groups
 
