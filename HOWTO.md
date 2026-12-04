@@ -84,7 +84,7 @@ There are one or more elected [chairs](https://swicg.github.io/charters/SocialWe
 - Facilitating [consensus](#consensus) decision making
 - Publishing draft and final [reports](#reports)
 
-Each [task force](#task-force) has one or more leaders. Their main responsibilities are:
+Each [task force](#task-forces) has one or more leaders. Their main responsibilities are:
 
 - Scheduling task force meetings
 - Facilitating task force meetings
@@ -143,9 +143,7 @@ The [public-swicg](https://lists.w3.org/Archives/Public/public-swicg/) mailing l
 
 Posts to the mailing list are under the W3C [Code of Conduct](#code-of-conduct).
 
-Messages that have limited scope are usually prefixed with an "[topic]" marker on the subject line. This is especially important for conversations about the work of specific task forces, which don't have their own mailing lists. For example, the subject line "[
-[webfinger] Test accounts for globally inclusive handles
-](https://lists.w3.org/Archives/Public/public-swicg/2026Oct/0020.html)" is intended primarily for people interested in the [Webfinger task force](https://github.com/swicg/activitypub-webfinger/).
+Messages that have limited scope are usually prefixed with an "[topic]" marker on the subject line. This is especially important for conversations about the work of specific task forces, which don't have their own mailing lists. For example, the subject line "[[webfinger] Test accounts for globally inclusive handles](https://lists.w3.org/Archives/Public/public-swicg/2026Oct/0020.html)" is intended primarily for people interested in the [Webfinger task force](https://github.com/swicg/activitypub-webfinger/).
 
 ### Meetings
 
